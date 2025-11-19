@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>RHSystem - Sistema de Recursos Humanos</title>
+    
+    <!-- CSS Centralizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- SIDEBAR (FIJO - SIEMPRE VISIBLE) -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">RH</div>
+            <h1>RHSystem</h1>
+        </div>
+
+        <nav class="nav-menu">
+            <a class="nav-item active" data-module="dashboard">
+                <span class="nav-icon">📊</span>
+                <span class="nav-label">Dashboard</span>
+            </a>
+            <a class="nav-item" data-module="employees">
+                <span class="nav-icon">👥</span>
+                <span class="nav-label">Empleados</span>
+            </a>
+            <a class="nav-item" data-module="attendance">
+                <span class="nav-icon">⏰</span>
+                <span class="nav-label">Asistencias</span>
+            </a>
+            <a class="nav-item" data-module="absences">
+                <span class="nav-icon">🖐️</span>
+                <span class="nav-label">Ausencias</span>
+            </a>
+            <a class="nav-item" data-module="trainings">
+                <span class="nav-icon">🎓</span>
+                <span class="nav-label">Capacitaciones</span>
+            </a>
+            <a class="nav-item" data-module="evaluations">
+                <span class="nav-icon">⭐</span>
+                <span class="nav-label">Evaluaciones</span>
+            </a>
+            
+            <div class="nav-divider"></div>
+            
+            <a class="nav-item" data-module="loans">
+                <span class="nav-icon">💰</span>
+                <span class="nav-label">Préstamos</span>
+            </a>
+            <a class="nav-item" data-module="equipment">
+                <span class="nav-icon">👕</span>
+                <span class="nav-label">Equipamiento</span>
+            </a>
+            <a class="nav-item" data-module="timeclock">
+                <span class="nav-icon">🕐</span>
+                <span class="nav-label">Reloj Checador</span>
+            </a>
+            
+            <div class="nav-divider"></div>
+            
+            <a class="nav-item" data-module="settings">
+                <span class="nav-icon">⚙️</span>
+                <span class="nav-label">Configuración</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- MAIN WRAPPER -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <div class="main-wrapper">
+        
+        <!-- HEADER (FIJO - SIEMPRE VISIBLE) -->
+        <header class="header">
+            <div class="header-left">
+                <h2 id="page-title">Dashboard Principal</h2>
+            </div>
+            <div class="header-right">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Buscar empleado, capacitación...">
+                </div>
+                <div class="user-info">
+                    <div class="user-avatar">AD</div>
+                    <span class="user-name">Admin</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <!-- CONTENEDOR DE MÓDULOS (SPA) -->
+        <!-- ═══════════════════════════════════════════════════════════ -->
+        <main id="app-main">
+            <!-- Los módulos se cargarán dinámicamente aquí -->
+        </main>
+
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- SCRIPTS - CORE (cargar primero) -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <script src="js/core/utils.js"></script>
+    <script src="js/core/api.js"></script>
+    <script src="js/core/app.js"></script>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- SCRIPTS - MÓDULOS (cargar después del core) -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <script src="js/modules/dashboard.js"></script>
+    <script src="js/modules/empleados.js"></script>
+    <script src="js/modules/asistencias.js"></script>
+    <script src="js/modules/ausencias.js"></script>
+    <script src="js/modules/capacitaciones.js"></script>
+    <script src="js/modules/evaluaciones.js"></script>
+    <script src="js/modules/prestamos.js"></script>
+    <script src="js/modules/equipamiento.js"></script>
+    <script src="js/modules/reloj.js"></script>
+    <script src="js/modules/configuracion.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "data": {
+    "empresa": {
+      "nombre": "MMP Corporativo",
+      "razon": "MMP Corp S.A. de C.V.",
+      "rfc": "MMC850101ABC",
+      "calle": "Av. Principal 123",
+      "colonia": "Centro",
+      "ciudad": "Toluca",
+      "estado": "Estado de México",
+      "cp": "50000",
+      "telefono": "722-123-4567",
+      "telefono2": "722-765-4321",
+      "email": "info@mmpcorporativo.com",
+      "web": "www.mmpcorporativo.com",
+      "logo": null
+    },
+    "tema": "default",
+    "horarios": [
+      {
+        "id": 1,
+        "nombre": "Administrativo",
+        "entrada": "09:00",
+        "salida": "18:00",
+        "comida": "60 min",
+        "tolerancia": "10 min"
+      },
+      {
+        "id": 2,
+        "nombre": "Producción",
+        "entrada": "07:00",
+        "salida": "16:00",
+        "comida": "30 min",
+        "tolerancia": "5 min"
+      }
+    ],
+    "ausencias": {
+      "vacacionesPorAnio": [
+        { "anios": 1, "dias": 6 },
+        { "anios": 2, "dias": 8 },
+        { "anios": 3, "dias": 10 }
+      ],
+      "festivosOficiales": [
+        { "fecha": "01-01", "nombre": "Año Nuevo", "activo": true },
+        { "fecha": "01-05", "nombre": "Día del Trabajo", "activo": true },
+        { "fecha": "16-09", "nombre": "Independencia", "activo": true }
+      ],
+      "festivosEmpresa": []
+    },
+    "alertas": {
+      "licencias": {
+        "meses6": true,
+        "mes1": true,
+        "vencida": true
+      },
+      "retardos": {
+        "amarilla": { "cantidad": 3, "periodo": "mes" },
+        "roja": { "cantidad": 5, "periodo": "mes" }
+      },
+      "capacitaciones": {
+        "vencimientoMeses": 2
+      }
+    },
+    "equipamiento": {
+      "presupuestoZapatos": 800,
+      "presupuestoPlayeras": 0,
+      "permitirDiferencias": true,
+      "generarPrestamosAuto": true
+    },
+    "respaldos": {
+      "automatico": true,
+      "frecuencia": "diario",
+      "mantener": 10
+    }
+  },
+  "metadata": {
+    "created": "2025-11-18T20:00:00Z",
+    "version": "1.1"
+  }
+}
